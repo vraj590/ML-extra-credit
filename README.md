@@ -150,16 +150,3 @@ python -m src.evaluate_svg --sample_dir outputs/samples_uncond_t08 --render_dir 
 python -m src.evaluate_svg --sample_dir outputs/samples_prefix --render_dir outputs/rendered_prefix
 ```
 
-## 7. Report
-
-Use `report/report_template.tex`. Do not fabricate numbers. If a run fails or is scaled down, say so and explain the compute constraint.
-
-Minimum figures/tables to include:
-1. Dataset statistics table and token-length histogram.
-2. Rendered examples at low/medium/high complexity.
-3. LR sweep plot/table for SP Tiny.
-4. Model architecture and training-statistics table.
-5. SP scaling plot with power-law fit.
-6. µP LR sweep and SP-vs-µP scaling comparison.
-7. Extrapolated 10x-loss prediction with uncertainty.
-8. Generated sample grid and validity/render metrics.
